@@ -1,0 +1,16 @@
+# API endpoints (if any)
+/api/*  https://your-api-domain.com/api/:splat  200
+
+# SPA routing - redirect all non-file requests to index.html
+/*    /index.html   200
+
+# Force HTTPS
+http://healthxray.online/*  https://healthxray.online/:splat  301!
+http://www.healthxray.online/*  https://healthxray.online/:splat  301!
+
+# WWW redirect
+https://www.healthxray.online/*  https://healthxray.online/:splat  301!
+
+# Language specific redirects (optional)
+/ur/*  /?lang=ur  302
+/hi/*  /?lang=hi  302

@@ -1,0 +1,36 @@
+{
+  "name": "healthxray-website",
+  "version": "1.0.0",
+  "description": "HealthXRay - Professional Health Calculator Tools with AI Assistant",
+  "main": "index.html",
+  "scripts": {
+    "dev": "netlify dev",
+    "build": "echo 'No build step required'",
+    "deploy": "netlify deploy --prod"
+  },
+  "keywords": [
+    "health",
+    "calculator",
+    "BMI",
+    "calorie",
+    "period",
+    "pregnancy",
+    "AI",
+    "health-assistant",
+    "medical",
+    "wellness",
+    "fitness",
+    "nutrition"
+  ],
+  "author": "SufianX - HealthXRay.tech",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "netlify-cli": "^17.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sufianx/healthxray"
+  },
+  "homepage": "https://healthxray.online"
+}

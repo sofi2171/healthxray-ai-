@@ -1,0 +1,33 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://healthxray.online/sitemap.xml
+
+# Disallow sensitive areas
+Disallow: /.netlify/
+Disallow: /node_modules/
+Disallow: /.git/
+Disallow: /package.json
+Disallow: /netlify.toml
+
+# Allow all health tools and calculators
+Allow: /ai-chat.html
+Allow: /bmi-calculator.html
+Allow: /calorie-calculator.html
+Allow: /periods-calculator.html
+Allow: /pregnancy-calculator.html
+
+# Allow static assets
+Allow: /*.css
+Allow: /*.js
+Allow: /*.png
+Allow: /*.jpg
+Allow: /*.jpeg
+Allow: /*.gif
+Allow: /*.svg
+Allow: /*.ico
+Allow: /*.webp
+
+# Crawl delay (optional)
+Crawl-delay: 1
